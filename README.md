@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  Demo pública: pendiente de despliegue · <a href="docs/integraciones.md">Integraciones y hoja de ruta</a>
+  Demo pública: pendiente de despliegue · <a href="docs/despliegue.md">Guía de despliegue</a> · <a href="docs/integraciones.md">Integraciones y hoja de ruta</a>
 </p>
 
 ## Contexto
