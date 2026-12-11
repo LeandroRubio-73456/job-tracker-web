@@ -9,7 +9,7 @@ Rumbo organiza postulaciones, entrevistas y próximos pasos de una búsqueda lab
   <img src="docs/screenshots/movil.png" alt="Pantalla de acceso de Rumbo en móvil" width="22%">
 </p>
 
-## Qué permite
+## Funciones principales
 
 - Registrar y actualizar oportunidades con estado, fechas, notas y enlace a la oferta.
 - Ver el progreso y los próximos hitos desde un panel.
